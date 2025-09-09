@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100px;
+    background: linear-gradient(to right ,#b9375c , #546c11);
+    font-family: sans-serif;
+}
+.container{
+    width: 400px;
+    margin: 100px auto;
+    background: white;
+    border-radius: 6px;
+    padding-top: 10px ;
+    overflow: hidden;
+}
+form{
+    border-bottom: 1px solid #aaa;
+    padding: 10px 20px;
+    font-size: 22px;
+    display: flex;
+    justify-content: space-between;
+
+}
+form input{
+    font-size: 24px;
+    width: 100%;
+    margin-right:15px ;
+    border: none;
+    outline: none;
+}
+form button{
+    background: yellowgreen;
+    padding: 5px 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.todos{
+    list-style: none;
+
+}
+.todos li{
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 22px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.todo li span{
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+li.completed{
+    color: gray;
+
+}
+li.completed span{
+    text-decoration: line-through;
+}
